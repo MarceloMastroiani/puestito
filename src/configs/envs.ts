@@ -5,7 +5,6 @@ const envSchema = z
   .object({
     PORT: z.coerce.number<number>(),
   })
-  .passthrough();
 
 const result = envSchema.safeParse(process.env);
 
